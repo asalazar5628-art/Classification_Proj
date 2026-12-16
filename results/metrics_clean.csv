@@ -1,0 +1,2 @@
+,accuracy,precision,recall,f1,roc_auc,pred_fake_rate,params
+CustomCNN,0.96965,0.9717729784028126,0.9674,0.96958155850664,0.9961329250000002,0.49775,287585
